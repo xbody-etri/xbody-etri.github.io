@@ -17,7 +17,7 @@ lang: ko
 title: XBody
 description: "형태가 서로 다른 휴머노이드 로봇 사이에서 학습한 작업 능력을 공유하는 기술을 연구하는 과제의 홈페이지"
 project_name: "다양한 형태의 휴머노이드 간 작업 지능 공유를 위한 체화 인지 기반 행동 생성과 작업 계획 기술 개발"
-tagline: "형태가 서로 다른 휴머노이드 로봇 사이에서 학습한 작업 능력을 공유하는 기술을 연구한다."
+tagline: "형태가 서로 다른 휴머노이드 로봇 간 작업 지능의 공유와 전이 기술 개발"
 tagline_en: "Transfer of learned task capabilities across humanoid robots with different morphologies."
 avatar: assets/img/xbody-logo.png     # 머리띠와 첫 화면의 로고
 favicon: favicon.ico

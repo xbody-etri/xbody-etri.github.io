@@ -1,0 +1,16 @@
+# 바닥글의 RSS 아이콘. feed.xml 은 이 값과 관계없이 만들어진다.
+rss: false
+feed:
+  path: feed.xml
+
+# 글 아래의 외부 공유 단추. 모두 끈다.
+share:
+  email:
+  facebook:
+  linkedin:
+  pinterest:
+  pocket:
+  reddit:
+  tumblr:
+  twitter:
+  wordpress:

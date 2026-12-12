@@ -1,0 +1,21 @@
+# 과제 기본 정보. 과제 소개 페이지가 이 파일을 읽는다.
+number: "RS-2026-25550793"
+program: "STEAM연구(R&D)"
+subprogram: "미래유망융합기술파이오니어(전략형)"
+ministry:
+  name: "과학기술정보통신부"
+  name_en: "Ministry of Science and ICT (MSIT)"
+  url: "https://www.msit.go.kr"
+agency:
+  name: "한국연구재단"
+  name_en: "National Research Foundation of Korea (NRF)"
+  url: "https://www.nrf.re.kr"
+period:
+  total: "2026년 4월 1일부터 2030년 12월 31일까지"
+  phase1: "2026년 4월 1일부터 2027년 12월 31일까지"
+  phase2: "2028년 1월 1일부터 2030년 12월 31일까지"
+  total_en: "April 1, 2026 to December 31, 2030"
+
+# 지원 표기문
+support_text: "이 연구는 과학기술정보통신부의 재원으로 한국연구재단의 지원을 받아 수행한다(과제 번호 RS-2026-25550793)."
+support_text_en: "This research is supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (Ministry of Science and ICT, MSIT) (No. RS-2026-25550793)."

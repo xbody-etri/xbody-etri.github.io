@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% comment %} 첫 화면. 과제 한 줄 소개, 주요 메뉴, 최근 글 목록을 보여 준다. {% endcomment %}
+<div class="home">
+  <div id="main" class="xb-hero">
+    <div class="xb-hero-inner">
+      {% if site.avatar %}<img class="xb-hero-logo" src="{{ site.avatar | relative_url }}" alt="{{ site.title }} 로고">{% endif %}
+      <p class="xb-hero-code">{{ site.title }}</p>
+      <h1 class="xb-hero-title">{{ site.project_name }}</h1>
+      <p class="xb-hero-tagline">{{ site.tagline }}</p>
+      {% if site.tagline_en %}<p class="xb-hero-tagline-en" lang="en">{{ site.tagline_en }}</p>{% endif %}
+    </div>
+  </div>
+
+  <section class="xb-section">
+    <div class="xb-menu-grid">
+      {% for item in site.data.home_menu %}
+      <a class="xb-menu-card" href="{{ item.url | relative_url }}">
+        <strong>{{ item.title }}</strong>
+        {% if item.title_en %}<span class="xb-en" lang="en">{{ item.title_en }}</span>{% endif %}
+        <p>{{ item.text }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="xb-section">
+    <h2 class="xb-section-title">최근 글</h2>
+    {% include xb_post_list.liquid posts=site.posts limit=5 %}
+  </section>
+</div>

@@ -1,0 +1,8 @@
+---
+layout: page
+title: 블로그
+subtitle: Blog
+permalink: /blog/
+---
+{% comment %} categories 가 blog 인 글을 모아 보여 준다. {% endcomment %}
+{% include xb_post_list.liquid posts=site.categories.blog %}

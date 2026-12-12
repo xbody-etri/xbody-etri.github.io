@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# 사이트 주소. 조직 xbody-etri 의 저장소 xbody-etri.github.io 에 올린다.
+# 주소를 바꿀 때는 아래 두 줄만 고친다. 다른 파일은 고칠 필요가 없다.
+#   <조직이름>.github.io 저장소:  url: "https://<조직이름>.github.io"   baseurl: ""
+#   그 밖의 이름의 저장소:        url: "https://<조직이름>.github.io"   baseurl: "/<저장소이름>"
+# ---------------------------------------------------------------------------
+url: "https://xbody-etri.github.io"
+baseurl: ""
+#   그 밖의 이름의 저장소(예: xbody-etri/site)
+#       url: "https://xbody-etri.github.io"   baseurl: "/site"
+# ---------------------------------------------------------------------------
+url: "https://xbody-etri.github.io"      # 미정. 공개 전에 확정한다.
+baseurl: ""
+
+# 사이트 기본 정보
+lang: ko
+title: XBody
+description: "형태가 서로 다른 휴머노이드 로봇 사이에서 학습한 작업 능력을 공유하는 기술을 연구하는 과제의 홈페이지"
+project_name: "다양한 형태의 휴머노이드 간 작업 지능 공유를 위한 체화 인지 기반 행동 생성과 작업 계획 기술 개발"
+tagline: "형태가 서로 다른 휴머노이드 로봇 사이에서 학습한 작업 능력을 공유하는 기술을 연구한다."
+tagline_en: "Transfer of learned task capabilities across humanoid robots with different morphologies."
+avatar: assets/img/xbody-logo.png     # 머리띠와 첫 화면의 로고
+favicon: favicon.ico
+
+footer_text: >
+  XBody 과제. 지원: 과학기술정보통신부, 한국연구재단.
+  Powered by <a href="https://jekyllrb.com/">Jekyll</a> with <a href="https://github.com/sylhare/Type-on-Strap">Type on Strap</a>
+
+# 글 목록
+excerpt: true
+post_navigation: true
+
+# 기능
+katex: true                               # 수식. 저장소 안의 파일만 쓴다.
+color_theme: light                        # 어두운 테마는 끈다. 색은 _sass/_xbody.scss 에서 정한다.
+
+# 외부 추적 스크립트와 댓글 서비스는 쓰지 않는다. 아래 값은 비워 둔다.
+google_analytics:
+cookie_consent: false
+
+# 빌드 설정. GitHub Pages 가 지원하는 플러그인만 쓴다.
+permalink: /:categories/:year/:month/:day/:title/
+sass:
+  style: compressed
+plugins: [jekyll-seo-tag, jekyll-feed]
+exclude:
+  - README.md
+  - LICENSE-theme
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - data_master
+  - .bundle
+  - .jekyll-cache

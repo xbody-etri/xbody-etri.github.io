@@ -1,0 +1,4 @@
+{% comment %} 기관 목록. 사용법: {% include xb_org_list.liquid orgs=site.data.people.orgs %} {% endcomment %}
+<ul>
+{% for o in include.orgs %}<li>{% if o.url %}<a href="{{ o.url }}" target="_blank" rel="noopener">{{ o.name }}</a>{% else %}{{ o.name }}{% endif %}{% if o.name_en %} ({{ o.name_en }}){% endif %}</li>
+{% endfor %}</ul>

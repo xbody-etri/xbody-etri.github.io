@@ -1,0 +1,7 @@
+{% comment %} 날짜를 한국어 표기(2026년 12월 12일)로 출력한다. 작성자 이름은 _data/authors.yml 에 등록한 경우에만 나온다. {% endcomment %}
+{% assign author = site.data.authors[include.author] %}
+<div class="post-info">
+  <p class="meta">
+    {% if author.name %}{{ author.name }}, {% endif %}{{ include.date | date: "%Y년 %-m월 %-d일" }}
+  </p>
+</div>

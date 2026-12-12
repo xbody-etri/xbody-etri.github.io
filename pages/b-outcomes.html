@@ -1,0 +1,33 @@
+---
+layout: page
+title: 성과
+subtitle: Outcomes
+permalink: /outcomes/
+---
+{% comment %}
+  이 페이지는 _data/deliverables.json 을 읽는다. 그 파일은 직접 고치지 않는다.
+  data_master/ 의 CSV 를 고친 뒤 python3 scripts/build_site_data.py 를 실행하면 다시 만들어진다.
+{% endcomment %}
+{% assign d = site.data.deliverables %}
+<div class="xb-outcomes">
+  <p>과제의 연구 성과를 논문, 특허, 소프트웨어, 데이터셋으로 나누어 싣는다.</p>
+
+  <nav class="xb-outcome-nav">
+    <a href="#papers">논문 {{ d.papers.total | default: 0 }}</a>
+    <a href="#patents">특허 {{ d.patents.total | default: 0 }}</a>
+    <a href="#software">소프트웨어 {{ d.software.total | default: 0 }}</a>
+    <a href="#datasets">데이터셋 {{ d.datasets.total | default: 0 }}</a>
+  </nav>
+
+  <h2 id="papers">논문 <span class="xb-en" lang="en">Publications</span></h2>
+  {% include xb_outcome_list.liquid group=d.papers %}
+
+  <h2 id="patents">특허 <span class="xb-en" lang="en">Patents</span></h2>
+  {% include xb_outcome_list.liquid group=d.patents %}
+
+  <h2 id="software">소프트웨어 <span class="xb-en" lang="en">Software</span></h2>
+  {% include xb_outcome_list.liquid group=d.software %}
+
+  <h2 id="datasets">데이터셋 <span class="xb-en" lang="en">Datasets</span></h2>
+  {% include xb_outcome_list.liquid group=d.datasets %}
+</div>

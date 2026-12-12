@@ -1,0 +1,21 @@
+{% comment %}
+  글 목록. 사용법: {% include xb_post_list.liquid posts=site.categories.news limit=5 %}
+  limit 을 주지 않으면 전부 보여 준다.
+{% endcomment %}
+{% assign xb_posts = include.posts %}
+{% if xb_posts == nil or xb_posts.size == 0 %}
+<p class="xb-empty">아직 올린 글이 없다.</p>
+{% else %}
+<ul class="xb-post-list">
+  {% for post in xb_posts limit: include.limit %}
+  <li>
+    <span class="xb-post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {% if post.categories contains "news" %}<span class="xb-chip">소식</span>{% endif %}
+    {% if post.categories contains "blog" %}<span class="xb-chip">블로그</span>{% endif %}
+    {% if post.draft_notice %}<span class="xb-chip xb-chip-draft">초안</span>{% endif %}
+    {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncate: 140 }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}

@@ -1,0 +1,8 @@
+---
+layout: page
+title: 소식
+subtitle: News
+permalink: /news/
+---
+{% comment %} categories 가 news 인 글을 모아 보여 준다. {% endcomment %}
+{% include xb_post_list.liquid posts=site.categories.news %}

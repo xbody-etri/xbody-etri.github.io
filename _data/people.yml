@@ -1,0 +1,15 @@
+# 참여기관. 과제 소개 페이지와 참여기관 페이지가 이 파일을 읽는다.
+# 양식:
+#   - name: "기관 이름"
+#     name_en: "Organization Name"
+#     url: "https://..."
+orgs:
+  - name: "한국전자통신연구원"
+    name_en: "ETRI"
+    url: "https://www.etri.re.kr"
+  - name: "고려대학교"
+    name_en: "Korea University"
+  - name: "부산대학교"
+    name_en: "Pusan National University"
+  - name: "한국과학기술원"
+    name_en: "KAIST"

@@ -1,0 +1,21 @@
+# 첫 화면의 메뉴 상자. 순서대로 나온다.
+- title: "과제 소개"
+  title_en: "About"
+  url: /about/
+  text: "연구 배경, 목표, 연구 내용"
+- title: "성과"
+  title_en: "Outcomes"
+  url: /outcomes/
+  text: "논문, 특허, 소프트웨어, 데이터셋 목록"
+- title: "소식"
+  title_en: "News"
+  url: /news/
+  text: "과제 공지와 행사 소식"
+- title: "블로그"
+  title_en: "Blog"
+  url: /blog/
+  text: "연구 내용을 설명하는 글"
+- title: "참여기관"
+  title_en: "Institutions"
+  url: /people/
+  text: "과제에 참여하는 기관"

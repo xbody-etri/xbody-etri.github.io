@@ -1,0 +1,31 @@
+{% comment %}
+  성과 목록 한 종류를 연도별로 보여 준다.
+  사용법: {% include xb_outcome_list.liquid group=site.data.deliverables.papers %}
+  group 의 모양은 scripts/build_site_data.py 가 만드는 _data/deliverables.json 을 따른다.
+{% endcomment %}
+{% assign g = include.group %}
+{% if g == nil or g.total == 0 %}
+<p class="xb-empty">아직 올린 항목이 없다.</p>
+{% else %}
+<p class="xb-count">전체 {{ g.total }}건</p>
+{% for yg in g.years %}
+<h3 class="xb-year">{{ yg.year }}년 <span class="xb-year-count">{{ yg.items | size }}건</span></h3>
+<ul class="xb-outcome-list">
+  {% for item in yg.items %}
+  <li id="{{ item.id }}">
+    <strong>{{ item.title }}</strong>
+    {% if item.title_en %}<span class="xb-en" lang="en">{{ item.title_en }}</span>{% endif %}
+    <div class="xb-outcome-meta">
+      {% if item.kind %}<span class="xb-chip">{{ item.kind }}</span>{% endif %}
+      {% if item.authors %}{{ item.authors }}. {% endif %}
+      {% if item.venue %}{{ item.venue }}. {% endif %}
+      {% if item.number %}{{ item.number }}. {% endif %}
+      {% if item.date %}{{ item.date }}. {% endif %}
+      {% if item.description %}{{ item.description }} {% endif %}
+      {% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">링크</a>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endif %}

@@ -1,8 +1,6 @@
 {% comment %} 지원 기관 표기. 과제 소개 페이지 끝에 넣는다. 값은 _data/project.yml 에서 읽는다. {% endcomment %}
 {% assign pj = site.data.project %}
 <div class="xb-support">
-  <p>{{ pj.support_text }}</p>
-  <p lang="en" class="xb-support-en">{{ pj.support_text_en }}</p>
   <div class="xb-support-logos">
     <a class="xb-support-name" href="{{ pj.ministry.url }}" target="_blank" rel="noopener">{{ pj.ministry.name }}</a>
     <a class="xb-support-name" href="{{ pj.agency.url }}" target="_blank" rel="noopener">{{ pj.agency.name }}</a>

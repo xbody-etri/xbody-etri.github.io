@@ -197,6 +197,18 @@ a.button:hover { background: $xb-pink-4; border-color: $xb-pink-4; color: $xb-on
 
 /* 좁은 화면의 펼침 메뉴: 머리띠와 같은 바탕색을 쓴다 */
 @media screen and (max-width: 768px) {
-  nav li { background-color: $xb-pink-4; }
+  /* 좁은 화면의 펼침 메뉴: 모든 항목을 같은 바탕색과 글자색으로 */
+  nav ul li, nav ul li:nth-of-type(n) {
+    background-color: $xb-pink-4 !important;
+    backdrop-filter: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  nav ul li a { color: #fff !important; padding: 0.55em 0; }
   .xb-hero-title { font-size: 1.25em; }
+  /* 좁은 화면의 페이지 제목과 글 제목 */
+  h1.title { font-size: 1.6em; line-height: 1.35; word-break: keep-all; }
+  .post-info, .meta { font-size: 0.85em; }
 }
+
+/* 한국어 줄바꿈: 낱말 중간에서 끊지 않는다 */
+body { word-break: keep-all; overflow-wrap: break-word; }

@@ -3,6 +3,7 @@ layout: post
 title: "IITP 주간기술동향 게재: 이종 로봇 체화 간 지능 전이 공유 기술 동향"
 categories: blog
 tags: [기술동향]
+date: 2026-12-12 21:35:00 +0900
 author: xbody
 ---
 

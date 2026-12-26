@@ -72,6 +72,18 @@ article > header#main {
 }
 .post-info { display: block; }
 
+/* 블로그 글의 제목: 바탕색 띠를 쓰지 않고, 본문과 같은 흰 바탕에 왼쪽 정렬로 둔다. */
+article.xb-post > header#main {
+  background: none;
+  text-align: left;
+  border-bottom: 2px solid $xb-pink-2;
+  margin-bottom: 1.2em;
+  .title-padder { padding: 0; }
+  h1.title { font-size: 1.6em; line-height: 1.35; padding: 0.8em 0 0.3em; margin: 0; }
+  .post-info { padding: 0 0 0.8em; margin: 0; }
+  .post-info .meta { font-size: 0.85em; letter-spacing: 0; text-transform: none; margin: 0; padding: 0; color: $xb-pink-4; }
+}
+
 /* 본문 */
 .post-content {
   h2 { border-bottom: 2px solid $xb-pink-2; padding-bottom: 0.2em; margin-top: 1.6em; }

@@ -38,3 +38,7 @@ XBody is a research project conducted by the Electronics and Telecommunications 
 ## 지원
 
 {% include xb_support.liquid %}
+
+## 관련 과제
+
+- [LBA 에이전트](https://lbaa2022.github.io): 스스로 불확실성을 자각하며 질문하면서 성장하는 에이전트 기술 개발 과제

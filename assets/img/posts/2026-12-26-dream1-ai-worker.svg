@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="t d" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+  <title id="t">Dream-1을 AI Worker에 연결한 구조</title>
+  <desc id="d">원격 서버의 Dream-1이 카메라 영상과 지시문을 받아 양쪽 그리퍼의 말단 목표 자세를 내고, 로봇 쪽 역기구학이 팔마다 관절 일곱 개의 목표로 바꾸어 ROS 2로 제어한다. AI Worker 시연 170개로 모델을 미세조정한다.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker>
+  </defs>
+  <rect width="800" height="360" fill="#ffffff"/>
+  <!-- group frames -->
+  <rect x="20" y="40" width="290" height="190" rx="10" fill="#f4f6fa" stroke="#c5cedb"/>
+  <text x="34" y="64" font-size="14" fill="#4a5568">원격 서버</text>
+  <rect x="350" y="40" width="430" height="190" rx="10" fill="#f4f6fa" stroke="#c5cedb"/>
+  <text x="364" y="64" font-size="14" fill="#4a5568">AI Worker 쪽</text>
+  <!-- nodes -->
+  <rect x="50" y="90" width="230" height="110" rx="8" fill="#2f5d9e"/>
+  <text x="165" y="128" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Dream-1</text>
+  <text x="165" y="154" font-size="14" fill="#ffffff" text-anchor="middle">월드 액션 모델</text>
+  <text x="165" y="176" font-size="13" fill="#dbe6f6" text-anchor="middle">미래 영상과 행동을 함께 예측</text>
+  <rect x="380" y="90" width="170" height="110" rx="8" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+  <text x="465" y="130" font-size="17" font-weight="700" fill="#1a2433" text-anchor="middle">역기구학</text>
+  <text x="465" y="154" font-size="13" fill="#4a5568" text-anchor="middle">말단 목표 자세를</text>
+  <text x="465" y="173" font-size="13" fill="#4a5568" text-anchor="middle">관절 목표로 변환</text>
+  <rect x="600" y="90" width="160" height="110" rx="8" fill="#ffffff" stroke="#2f5d9e" stroke-width="2"/>
+  <text x="680" y="130" font-size="17" font-weight="700" fill="#1a2433" text-anchor="middle">ROS 2 제어</text>
+  <text x="680" y="154" font-size="13" fill="#4a5568" text-anchor="middle">팔마다 관절 7개</text>
+  <text x="680" y="173" font-size="13" fill="#4a5568" text-anchor="middle">그리퍼 개폐</text>
+  <!-- arrows top row -->
+  <line x1="280" y1="130" x2="378" y2="130" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+  <text x="329" y="120" font-size="12" fill="#1a2433" text-anchor="middle">양쪽 그리퍼의</text>
+  <text x="329" y="148" font-size="12" fill="#1a2433" text-anchor="middle">말단 목표 자세</text>
+  <line x1="550" y1="145" x2="598" y2="145" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+  <!-- feedback: cameras + instruction -->
+  <path d="M680 200 V262 H165 V202" fill="none" stroke="#4a5568" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="300" y="248" width="270" height="28" fill="#ffffff"/>
+  <text x="435" y="267" font-size="13" fill="#1a2433" text-anchor="middle">카메라 영상 3개(머리, 양쪽 손목)와 지시문</text>
+  <!-- fine-tuning -->
+  <rect x="50" y="300" width="330" height="44" rx="8" fill="#fff4e0" stroke="#d99a2b"/>
+  <text x="215" y="327" font-size="14" fill="#1a2433" text-anchor="middle">미세조정: AI Worker 시연 170개, 약 76분</text>
+  <path d="M100 300 V202" fill="none" stroke="#d99a2b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="400" y="26" font-size="16" font-weight="700" fill="#1a2433" text-anchor="middle">Dream-1을 AI Worker에 연결한 구조</text>
+</svg>

@@ -42,7 +42,7 @@ cookie_consent: false
 permalink: /:categories/:year/:month/:day/:title/
 sass:
   style: compressed
-plugins: [jekyll-seo-tag, jekyll-feed]
+plugins: [jekyll-seo-tag, jekyll-feed, jekyll-sitemap]   # sitemap: 검색 엔진이 모든 페이지를 찾도록 sitemap.xml 을 만든다.
 exclude:
   - README.md
   - LICENSE-theme

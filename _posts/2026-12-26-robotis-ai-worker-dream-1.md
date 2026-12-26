@@ -6,6 +6,7 @@ tags: [기술동향]
 date: 2026-12-26 11:00:00 +0900
 author: thibault_minsu
 thumbnail: /assets/img/posts/2026-12-26-dream1-ai-worker.svg
+share_image: /assets/img/posts/2026-12-26-dream1-ai-worker.png
 ---
 
 로보티즈가 Dream Labs의 월드 액션 모델(World Action Model) Dream-1을 양팔 로봇 AI Worker에 적용한 과정을 기술 문서와 영상으로 공개하였다. 새로운 전이 방법을 제안한 글은 아니며, 이미 학습된 모델을 구조가 다른 로봇에 연결하는 과정을 기록한 적용 사례이다.

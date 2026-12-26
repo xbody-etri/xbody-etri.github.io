@@ -21,6 +21,7 @@ tagline: "형태가 서로 다른 휴머노이드 로봇 간 작업 지능의 �
 tagline_en: "Transfer of learned task capabilities across humanoid robots with different morphologies."
 avatar: assets/img/xbody-logo.png     # 머리띠와 첫 화면의 로고
 favicon: favicon.ico
+share_image: /assets/img/xbody-share.png   # 주소를 공유할 때 보이는 기본 그림(1200x630). 글은 share_image 로 따로 정할 수 있다.
 
 footer_text: >
   XBody 과제. 지원: 과학기술정보통신부, 한국연구재단.

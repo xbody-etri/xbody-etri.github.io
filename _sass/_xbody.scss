@@ -83,6 +83,13 @@ article.xb-post > header#main {
   .post-info { padding: 0 0 0.8em; margin: 0; }
   .post-info .meta { font-size: 0.85em; letter-spacing: 0; text-transform: none; margin: 0; padding: 0; color: $xb-pink-4; }
 }
+/* 블로그 글 본문의 장 제목: 글 제목(1.6em)에 맞춰 테마의 비율(2.3 : 1.75 : 1.5 : 1.15)대로 줄인다. */
+article.xb-post .post-content {
+  h1 { font-size: 1.4em; }
+  h2 { font-size: 1.25em; margin-top: 1.8em; }
+  h3 { font-size: 1.1em; }
+  h4 { font-size: 1em; }
+}
 
 /* 본문 */
 .post-content {

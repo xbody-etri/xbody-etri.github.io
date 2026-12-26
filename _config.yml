@@ -53,3 +53,10 @@ exclude:
   - data_master
   - .bundle
   - .jekyll-cache
+
+# 검색 엔진 소유 확인 파일은 사이트맵에 넣지 않는다.
+defaults:
+  - scope:
+      path: "googleec1bc8b8871ddef9.html"
+    values:
+      sitemap: false
